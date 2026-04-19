@@ -4,7 +4,7 @@
 - Al iniciar la wiki se puede empezar a escribir todo lo realcionado al proyecto
 
 6
-la memoria estatica se reserva automáticamente al compilar y la memoria dinamica se reserva manualmente durante la ejecución usando funciones
+-la memoria estatica se reserva automáticamente al compilar y la memoria dinamica se reserva manualmente durante la ejecución usando funciones
 -Memoria estatica:
 *Se asigna antes de que el programa empiece a ejecutarse
 *Tamaño fijo, no cambia durante la ejecución
